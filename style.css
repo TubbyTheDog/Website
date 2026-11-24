@@ -1,0 +1,107 @@
+/* CSS Document */
+html {font-size:100%}
+
+body {background-color:var(--pale);}
+
+header {background-color:var(--yellow);
+    margin:0.5em;
+    padding:3em 1em;
+    background-image:url(Images/banner.png);
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position: center center;}
+
+nav {float:left;
+    width:12vw;
+    padding:1em;
+    margin:0.5em;
+    background-color:var(--orange);
+    height:100vh;
+    }
+    
+figcaption {font-style:italic;
+    }
+    
+article picture {height:50%}
+    
+header, article, nav, nav div {
+    border: 1px black solid;
+    border-radius:10px}
+    
+header h1{text-shadow:-2px -2px 0 white,2px -2px 0 white,-2px 2px 0 white,2px 2px 0 white;}
+    
+article {width:58vw;    
+    margin-left:auto;
+    margin-right:auto;
+    background-color:var(--yellow);
+    padding: 0.5em 1em;
+    margin-top:1em;
+    overflow:hidden}
+    
+article figure {margin:0 1em 0;}
+    
+article h2 {text-align:left;
+        font-size: 2rem}
+    
+a:link {color:var(--brown);
+        font-weight:bold;}
+a:hover {color:var(--blue);}
+a:visited {}    
+
+hr {border-color:var(--brown);}
+    
+h1,h2 {text-align:center;
+    margin:0;}
+
+nav div{
+    background-color:var(--yellow);}
+
+nav li {list-style-type:none;
+        margin:0.1rem;
+        padding:0.2rem 0;}
+
+/* Classes */
+.top-return {text-align:center;}
+
+.logo {border:black solid 1px;
+        border-radius:100%;
+        background-image:url(Images/MiniDandelionTeaCupSetLogo.png);
+        background-size:cover;
+        background-repeat:no-repeat;
+        background-position: center center;
+        width:12vw;
+        height:12vw;
+        margin:1em auto 0;}
+
+.credit {color:grey;
+        font-size:0.7rem;
+        margin:0 1em 0;
+        text-align:right;}
+
+.navlist {width:100%;
+        margin-left:auto;
+        margin-right:auto;
+        padding:0;}
+        
+.insideHeader {
+        padding:0 0.2rem;
+        border: 1px black solid;
+        border-radius:10px;
+        background-color:var(--green);}
+
+.sidePics {
+        float:left;}
+
+/* IDs */
+#unfloat {clear:both;}
+
+/* Variables */
+:root {
+--yellow: #FCE951;
+--orange: #FCB762;
+--pale: #FCF6E1;
+--brown: #B34000;
+--green: #0DA832;
+--blue: #103BEF;
+/* To use: background-color:var(--background-colour); */
+}
