@@ -29,9 +29,12 @@ figcaption {font-style:italic;
 /*i looked up other border types for this*/
 fieldset{border:black 2px ridge;}
 
+form{width:clamp(618px,50%,800px);
+    margin:0 auto;}
+
 label,input,select{margin:0 2.5rem;}
 
-select{width:13.3rem}
+select{width:12.5rem}
     
 article picture {height:50%}
     
@@ -129,12 +132,21 @@ nav li {list-style-type:none;
         
 .label {font-weight:bold}
 
+.search{color:black !important;
+        text-decoration:none;
+        font-weight:normal !important;} /*cool override trick*/
+
 .button {background-color:var(--grey2);
         border-radius:10px;
         width:auto;
         margin-left:16%;
         margin-right:19%;
         margin-top:1em}
+
+.paragraph{
+        margin:0 auto;
+        width:50%;
+        }
 
 .rightForm {align:left;
         float:right}
